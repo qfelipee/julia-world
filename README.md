@@ -11,6 +11,17 @@ Jogo feito só com **HTML, CSS e JavaScript puro** (sem backend, sem bibliotecas
 - 🧚 **Voo da Fada**: toque para voar entre os cristais e junte estrelas.
 - 🐍 **Cobrinha Mágica**: coma estrelas, cresça e desvie dos cristais.
 
+## Cantinhos (botões na tela inicial)
+- 🎀 **Cantinho da Princesa**: cuide da sua princesa como num bichinho virtual. Dê comidinha, banho, hora de dormir, dance com ela e troque de roupa no guarda-roupa. As necessidades baixam com o tempo, até quando você está fora.
+- 🐾 **Cantinho dos Bichinhos**: adote e cuide dos animaizinhos (comida preferida, carinho, bolinha, soneca), dê nome a eles e leve um para as aventuras.
+- 🔊 A princesa e cada bichinho têm voz e sons próprios, gerados no navegador (sem arquivos de áudio).
+
+## Visual e música
+- Bonecas com sombreamento realista (olhos, cílios, lábios, cabelo brilhante, dobras do vestido e sapatos com brilho).
+- Bichinhos desenhados e animados (piscam, balançam o rabo, mastigam, dormem), iguais em qualquer aparelho.
+- Quarto e jardim com luz do dia e da noite conforme o horário.
+- **Escolha da música de fundo**: em *Config* (lista com 17 faixas, modo automático ou sem música) ou no botão 🎵 abaixo do jogo, que troca a faixa na hora.
+
 ## Extras
 Três princesas com nome personalizado, loja com mais de 80 itens (vestidos, cabelos, coroas, acessórios, sapatos, varinhas, rastros, cores de fogo e bichinhos), 32 conquistas, missões diárias, baú diário, tela de ajuda, bônus diário com sequência, configurações de volume, tela cheia, suporte a controle e progresso salvo no navegador.
 
@@ -35,4 +46,4 @@ Na Arena, no celular, arraste o dedo na tela para mover. Nos Cristais, toque ou 
 - `icon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`: ícones
 - `.nojekyll`: evita processamento do Jekyll no GitHub Pages
 
-> Ao alterar o jogo, troque o nome do cache em `sw.js` (`julia-world-v8` → `v9`) para os jogadores receberem a atualização.
+> Ao alterar o jogo, troque o nome do cache em `sw.js` (`julia-world-v11` → `v12`) para os jogadores receberem a atualização.
