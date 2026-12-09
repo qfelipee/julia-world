@@ -59,4 +59,3 @@ Também funciona no GitHub Pages (envie tudo para a raiz e ative Pages em Settin
 - `extras.js`: Corrida Encantada e Cartinhas · `cartinhas.js`: textos das cartinhas (edite aqui)
 - `pwa.js`: instalar e atualizar · `sw.js` + `version.js`: offline e versão
 - `manifest.webmanifest`, `icon*.png`, `icon.svg`, `apple-touch-icon.png`: instalação e ícones
-- `vercel.json`: cabeçalhos de cache para a atualização chegar rápido
