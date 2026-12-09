@@ -10,6 +10,10 @@ Jogo feito só com **HTML, CSS e JavaScript puro** (sem backend, sem bibliotecas
 - ⭐ **Chuva de Estrelas**: pegue estrelas caindo em 45 segundos e desvie das gosmas.
 - 🧚 **Voo da Fada**: toque para voar entre os cristais e junte estrelas.
 - 🐍 **Cobrinha Mágica**: coma estrelas, cresça e desvie dos cristais.
+- 🦄 **Corrida Encantada** (novo): corra sem parar, pule os cristais (toque ou Espaço, 2x = pulo duplo), desvie das gosmas voadoras e junte estrelas, corações e o super ímã.
+
+## Cartinhas do Felipe 💌 (novo)
+Botão na tela inicial. Cada cartinha abre quando a Julia junta mais estrelas, em qualquer modo, e a abertura vem com um aviso e um presentinho de ★. Os textos ficam em **`cartinhas.js`**: edite à vontade (use `{nome}` para o nome da princesa). Nesse mesmo arquivo, preencha `CASAL.inicio` com a data do início do namoro (`'AAAA-MM-DD'`) para a tela inicial mostrar "Juntos há X dias".
 
 ## Cantinhos (botões na tela inicial)
 - 🎀 **Cantinho da Princesa**: cuide da sua princesa como num bichinho virtual. Dê comidinha, banho, hora de dormir, dance com ela e troque de roupa no guarda-roupa. As necessidades baixam com o tempo, até quando você está fora.
@@ -35,15 +39,20 @@ Três princesas com nome personalizado, loja com mais de 80 itens (vestidos, cab
 
 Na Arena, no celular, arraste o dedo na tela para mover. Nos Cristais, toque ou arraste as gemas.
 
-## Como publicar no GitHub Pages
-1. Crie um repositório e envie **todos** os arquivos desta pasta para a raiz.
-2. Em *Settings → Pages*, escolha a branch `main` e a pasta `/ (root)`.
-3. Abra o link gerado (`https://seu-usuario.github.io/seu-repo/`). Para instalar como app, use o botão **Instalar app** em Config (no iPhone: Compartilhar → Adicionar à Tela de Início).
+## Instalar e atualizar (PWA)
+- **📲 Instalar no celular**: botão na tela inicial (e em Config). Mostra o passo a passo para iPhone (Safari), Android (Chrome) e computador, e no Android/Chrome tem o botão **Instalar agora**.
+- **🔄 Atualizar**: quando há versão nova publicada, aparece o aviso "Tem uma versão nova do Julia World!" com o botão **Atualizar**. Também dá para tocar em **Buscar atualização** em Config. O jogo funciona offline.
+
+## Como publicar uma atualização (Vercel)
+1. Mude o jogo.
+2. Troque a versão em **`version.js`** (ex.: `2.0.0` → `2.0.1`). É o único lugar: o `sw.js` e o jogo leem esse arquivo.
+3. `git add`, `git commit` e `git push`: a Vercel publica sozinha, e quem já tem o jogo vê o aviso de atualização.
+
+Também funciona no GitHub Pages (envie tudo para a raiz e ative Pages em Settings).
 
 ## Arquivos
-- `index.html`: o jogo inteiro
-- `manifest.webmanifest` e `sw.js`: PWA (instalação e modo offline)
-- `icon.svg`, `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png`: ícones
-- `.nojekyll`: evita processamento do Jekyll no GitHub Pages
-
-> Ao alterar o jogo, troque o nome do cache em `sw.js` (`julia-world-v11` → `v12`) para os jogadores receberem a atualização.
+- `index.html`: telas e botões · `styles.css`: visual · `game.js`: o jogo (modos, loja, cantinhos)
+- `extras.js`: Corrida Encantada e Cartinhas · `cartinhas.js`: textos das cartinhas (edite aqui)
+- `pwa.js`: instalar e atualizar · `sw.js` + `version.js`: offline e versão
+- `manifest.webmanifest`, `icon*.png`, `icon.svg`, `apple-touch-icon.png`: instalação e ícones
+- `vercel.json`: cabeçalhos de cache para a atualização chegar rápido
