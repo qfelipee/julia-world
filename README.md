@@ -15,6 +15,9 @@ Castelo ao entardecer, desenhado no próprio jogo: céu estrelado, lanternas sub
 - 🐍 **Cobrinha Mágica**: coma estrelas, cresça e desvie dos cristais.
 - 🦄 **Corrida Encantada** (novo): corra sem parar, pule os cristais (toque ou Espaço, 2x = pulo duplo), desvie das gosmas voadoras e junte estrelas, corações e o super ímã.
 
+## Música própria 🎶
+Em **Config → Minha música…** a Julia escolhe uma música que já tem no aparelho (mp3, m4a...). O arquivo fica guardado só nesse aparelho e toca no lugar da música do jogo; o jogo não inclui nem envia nenhuma música de terceiros.
+
 ## Cartinhas do Felipe 💌 (novo)
 Botão na tela inicial. Cada cartinha abre quando a Julia junta mais estrelas, em qualquer modo, e a abertura vem com um aviso e um presentinho de ★. Os textos ficam em **`cartinhas.js`**: edite à vontade (use `{nome}` para o nome da princesa). Nesse mesmo arquivo, preencha `CASAL.inicio` com a data do início do namoro (`'AAAA-MM-DD'`) para a tela inicial mostrar "Juntos há X dias".
 
@@ -55,7 +58,7 @@ Também funciona no GitHub Pages (envie tudo para a raiz e ative Pages em Settin
 
 ## Arquivos
 - `index.html`: telas e botões · `styles.css`: visual · `game.js`: o jogo (modos, loja, cantinhos)
-- `titulo.js`: cena da tela inicial
+- `titulo.js`: cena da tela inicial · `musica.js`: Minha música
 - `extras.js`: Corrida Encantada e Cartinhas · `cartinhas.js`: textos das cartinhas (edite aqui)
 - `pwa.js`: instalar e atualizar · `sw.js` + `version.js`: offline e versão
 - `manifest.webmanifest`, `icon*.png`, `icon.svg`, `apple-touch-icon.png`: instalação e ícones

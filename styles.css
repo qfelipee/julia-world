@@ -140,3 +140,5 @@ body.rain #pad>div:last-child{visibility:hidden}
 .t-ins{font:600 1.4cqw Fredoka,sans-serif;color:#ffe9f4;background:rgba(255,255,255,.12);border:.2cqw dashed rgba(255,255,255,.5);border-radius:3cqw;padding:.5cqw 1.8cqw;cursor:pointer}
 .t-ins:hover{background:rgba(255,255,255,.22)}
 @media (prefers-reduced-motion:reduce){.t-esq>*,.t-coroa,.t-play::after{animation:none}}
+
+.oculto{display:none!important}
