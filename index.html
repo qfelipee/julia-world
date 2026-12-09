@@ -22,15 +22,24 @@
 <div id="wrap">
 <canvas id="c" width="960" height="540"></canvas>
 <section class="scr on" id="s-title">
-<div class="sub">A AVENTURA DAS PRINCESAS</div>
-<div class="logo">Julia World</div>
-<div class="tag">Aventura, arena mágica e cristais: escolha seu jeito de jogar.</div>
-<button class="btn big" id="b-play">Jogar</button>
-<div class="row"><button class="btn pk" id="b-care">🎀 Cantinho da Princesa</button><button class="btn pk" id="b-pets">🐾 Cantinho dos Bichinhos</button></div>
-<div class="row"><button class="btn g" id="b-shop">Loja ★ <span id="w1">0</span></button><button class="btn g" id="b-ach">Conquistas</button><button class="btn g" id="b-set">Config</button><button class="btn g" id="b-how">Ajuda</button><button class="btn g" id="b-chest">🎁 Baú diário</button></div>
-<div class="row"><button class="btn g" id="b-cart">💌 Cartinhas <span id="cn" class="wal"></span></button><button class="btn g" id="b-inst2">📲 Instalar no celular</button></div>
-<div class="rec" id="rec"></div>
-<div class="rec" id="juntos"></div>
+<div class="t-esq">
+<div class="t-selo">✦ a aventura das princesas ✦</div>
+<h1 class="t-logo"><span class="t-coroa" aria-hidden="true">👑</span><span class="t-j">Julia</span><span class="t-w">World</span></h1>
+<p class="t-tag">Um reino de magia, bichinhos e estrelas, feito com carinho para você.</p>
+<button class="t-play" id="b-play"><span class="t-ic">▶</span>Jogar</button>
+<div class="t-info"><span id="rec"></span><span id="juntos"></span></div>
+<div class="t-grade">
+<button class="t-tile c-rosa" id="b-care"><i>🎀</i><b>Princesa</b></button>
+<button class="t-tile c-lilas" id="b-pets"><i>🐾</i><b>Bichinhos</b></button>
+<button class="t-tile c-ouro" id="b-shop"><i>🛍️</i><b>Loja</b><em>★ <span id="w1">0</span></em></button>
+<button class="t-tile c-ouro" id="b-ach"><i>🏆</i><b>Conquistas</b></button>
+<button class="t-tile c-rosa" id="b-cart"><i>💌</i><b>Cartinhas</b><em id="cn"></em></button>
+<button class="t-tile c-ouro" id="b-chest"><i>🎁</i><b id="chest-l">Baú diário</b></button>
+<button class="t-tile c-lilas" id="b-set"><i>⚙️</i><b>Config</b></button>
+<button class="t-tile c-lilas" id="b-how"><i>❓</i><b>Ajuda</b></button>
+</div>
+<button class="t-ins" id="b-inst2">📲 Instalar no celular</button>
+</div>
 </section>
 <section class="scr" id="s-sel">
 <h2>Escolha sua princesa</h2>
@@ -81,6 +90,7 @@
 <script src="cartinhas.js"></script>
 <script src="game.js"></script>
 <script src="extras.js"></script>
+<script src="titulo.js"></script>
 <script src="pwa.js"></script>
 </body>
 </html>

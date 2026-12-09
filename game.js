@@ -419,6 +419,7 @@ function render(){const bc=(st==='play'||st==='pause')?gm:'menu';if(bc!==bodyCls
  ctx.save();
  if(shake>0){ctx.translate((Math.random()-.5)*shake,(Math.random()-.5)*shake);shake*=.86;if(shake<.4)shake=0}
  const menu=MENUS.includes(st),ig=['play','pause','over','win','upg'].includes(st);if(ig&&gm!=='plat'){if(gm==='arena')drawArena();else if(gm==='m3')drawM3();else if(gm==='mem')drawMem();else if(gm==='rain')drawRain();else if(gm==='fly')drawFly();else if(gm==='snake')drawSnake();else if(EX[gm])EX[gm].draw();else if(gm==='care')drawCare();else drawPet();ctx.restore();return}
+ if(st==='title'&&typeof drawTitle==='function'){drawTitle();ctx.restore();return}
  if(menu){const mi=Math.floor(t/1100)%12;if(mi!==curMenu){curMenu=mi;L=build(mi,1);th=TH[mi];mkCloud()}cam=(t*1.5)%(L.len-W)}
  drawBG();ctx.save();ctx.translate(-Math.floor(cam),0);
  drawGoal();drawSolids();for(const s of L.sc)if(inV(s.x,90))drawSc(s);
@@ -847,7 +848,7 @@ const todayK=()=>new Date().toDateString();
 function trail(x,y){const k=eq.rs;if(!k||t%3)return;
  const o=[null,{c:'#ff6a9a',sh:'h'},{c:['#ffd23f','#fff'],sh:'s'},{c:['#ffc4e2','#fff'],sh:'c'},{c:'hsl('+((t*9)%360)+',90%,62%)',sh:'c'},{c:['#ffb03a','#ff6a1a'],sh:'c'}][k];
  if(o)emit(x,y,1,{c:o.c,sh:o.sh,v:.8,g:k===5?-.03:.02,l:28,s:3})}
-function chestUI(){const b=$('b-chest'),d=chd===todayK();b.textContent=d?'🎁 Baú (volte amanhã)':'🎁 Baú diário';b.disabled=d}
+function chestUI(){const b=$('b-chest'),d=chd===todayK();$('chest-l').textContent=d?'Volte amanhã':'Baú diário';b.disabled=d}
 function openChest(){if(chd===todayK())return;ia();const r=[20,30,40,50,75,120,250][Math.min(6,Math.floor(Math.pow(Math.random(),2.2)*7))];
  wallet+=r;chd=todayK();S.chest++;save();upW();chestUI();banner(['c','🎁','Baú diário','',r],'Recompensa');sfx('orb')}
 

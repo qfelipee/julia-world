@@ -4,7 +4,7 @@
    - Uma versão nova fica "esperando" até a pessoa tocar em Atualizar (o jogo mostra o aviso). */
 importScripts('version.js');
 const C = 'julia-world-' + self.JW_VERSAO;
-const ASSETS = ['./', './index.html', './styles.css', './game.js', './extras.js', './cartinhas.js', './pwa.js', './version.js',
+const ASSETS = ['./', './index.html', './styles.css', './game.js', './extras.js', './titulo.js', './cartinhas.js', './pwa.js', './version.js',
   './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

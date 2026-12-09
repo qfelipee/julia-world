@@ -2,6 +2,9 @@
 
 Jogo feito só com **HTML, CSS e JavaScript puro** (sem backend, sem bibliotecas). Funciona no navegador e pode ser instalado como app (PWA), inclusive offline.
 
+## Tela inicial
+Castelo ao entardecer, desenhado no próprio jogo: céu estrelado, lanternas subindo, pétalas e a princesa que você escolheu ao lado do castelo. O menu virou um painel de atalhos (Princesa, Bichinhos, Loja, Conquistas, Cartinhas, Baú, Config e Ajuda). O arquivo da cena é `titulo.js`.
+
 ## Modos de jogo
 - 🏰 **Aventura**: 12 fases de plataforma (campo, floresta, praia, deserto, caverna, neve, vulcão, nuvens, pântano, cidade de doces, ruínas e galáxia), 4 chefes e fogo mágico limitado pelas bolinhas de fogo coletadas.
 - 💥 **Arena Mágica**: sobreviva a ondas de monstros, escolha upgrades e use a Nova.
@@ -52,6 +55,7 @@ Também funciona no GitHub Pages (envie tudo para a raiz e ative Pages em Settin
 
 ## Arquivos
 - `index.html`: telas e botões · `styles.css`: visual · `game.js`: o jogo (modos, loja, cantinhos)
+- `titulo.js`: cena da tela inicial
 - `extras.js`: Corrida Encantada e Cartinhas · `cartinhas.js`: textos das cartinhas (edite aqui)
 - `pwa.js`: instalar e atualizar · `sw.js` + `version.js`: offline e versão
 - `manifest.webmanifest`, `icon*.png`, `icon.svg`, `apple-touch-icon.png`: instalação e ícones
